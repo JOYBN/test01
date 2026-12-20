@@ -4,6 +4,7 @@ https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/asian.png", Asian TV HD
 https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/atnbangla.png", ATN Bangla HD
+http://redforce.live:8082/ATN.BANGLA.HD/tracks-v1a1/mono.m3u8?token=f7781dd72e3516e27e532363d5bae0c4678e2f4b-249ef1d273443784731f0e383a735889-1793754406-1793743606
 http://10.20.30.40:8088/202/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/atnnews.png", ATN News HD
 http://10.20.30.40:8088/203/tracks-v1a1/mono.m3u8
