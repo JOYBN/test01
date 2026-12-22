@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/Ananda.png", Anando TV
-https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
+http://ms.towkai.com/anandatv_ml/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/asian.png", Asian TV HD
-https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
+http://ms.towkai.com/asiantv_ml/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/atnbangla.png", ATN Bangla HD
 http://redforce.live:8082/ATN.BANGLA.HD/tracks-v1a1/mono.m3u8?token=f7781dd72e3516e27e532363d5bae0c4678e2f4b-249ef1d273443784731f0e383a735889-1793754406-1793743606
 http://10.20.30.40:8088/202/tracks-v1a1/mono.m3u8
@@ -19,7 +19,7 @@ https://tvsen5.aynaott.com/tgUzrtunsdrhnsn/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/bijoy.png", Bijoy TV HD
 http://ms.towkai.com/bijoy_ml/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/boishakhi.png", Boishakhi TV HD
-https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8
+http://ms.towkai.com/boishakhi_ml/index.m3u8
 http://10.20.30.40:8088/211/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/btvcc.png", BTV Chattagram
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/tracks-v1a1/mono.ts.m3u8
@@ -52,24 +52,28 @@ http://10.20.30.40:8088/204/tracks-v1a1/mono.m3u8
 https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
 https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/desh.png", Desh TV HD
-https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
+http://ms.towkai.com/DeshSD/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/duronto.png", Duronto TV HD
+http://ms.towkai.com/DurontoHD/index.m3u8
 http://10.20.30.40:8088/605/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/ekattor.png", Ekattor TV HD
 https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
 http://103.135.253.32:8080/Ekattor-TV/index.m3u8
 http://10.20.30.40:8088/201/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/ekushey.png", Ekushey TV BD
-https://tvsen6.aynaott.com/y4mEVZNAAGbbZX/index.m3u8
+http://ms.towkai.com/Ekusheytv/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/ekhon.png", Ekhon TV HD
+http://ms.towkai.com/EkhonHD/index.m3u8
 https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
 #EXTINF:0 type="stream" channelId="-1", EP TV HD
 
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/entertv.png", Enter TV HD
 https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/gtvhd.png", Gazi TV HD
+http://ms.towkai.com/gazi_ml/index.m3u8
 http://100.100.100.98:4518/GTV/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/glb.png", Global TV BD
+http://ms.towkai.com/globaltv/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/green.png", Green TV HD
 http://ms.towkai.com/GreenTV/index.m3u8
@@ -94,6 +98,7 @@ https://live.playmax.live/matribhumi/index.m3u8
 #EXTINF:0 type="stream" channelId="-1", Movie Bangla
 http://alvetv.com/moviebanglatv/8080/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/mohona.png", Mohona TV HD
+http://ms.towkai.com/MOHONA/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/mytv.png", MYTV HD
 https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
@@ -124,6 +129,7 @@ http://100.64.64.11/sangshad/index.m3u8
 https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
 https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/somoy.png", Somoy TV HD
+http://ms.towkai.com/somoytv/index.m3u8
 https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
 http://10.20.30.40:8088/205/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/starnews.png", Star News HD
@@ -136,6 +142,7 @@ https://app.ncare.live/live-orgin/timetvusa.stream/live-orgin/timetvusa.stream/c
 #EXTINF:0 type="stream" channelId="-1", Thikana TV HD
 https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/chunklist_w1163893916.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/tsports.png", T Sports HD
+http://ms.towkai.com/T_SportsFHD/index.m3u8
 http://10.20.30.40:8088/102/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/JOYBN/images/main/logos/tsports.png", T Sports_FHD
 http://103.205.132.29:8081/T-Sports-FHD/index.m3u8
