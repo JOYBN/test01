@@ -537,4 +537,5 @@ https://ranacable.duckdns.org/ZodiakTv/index.m3u8
 http://27.124.71.27/Sony_Aath/index.m3u8
 #EXTINF:0 type="stream" channelId="-1", TTTTTTTTTT
 https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel24-sg-e8e.stream/tracks-v1a1/mono.m3u8?st=VXIVEsdnoyZa8ORtMA5O6A&e=1798557954&n=103.24
-
+#EXTINF:0 type="stream" channelId="-1", SSSSS
+https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8?st=iU6MZrKwy5WjPKsXSlPkiw&e=1798558159&n=103.24
